@@ -1,14 +1,14 @@
-# ¡Hola! [cite_start]Soy Leonardo Hasson 👋 [cite: 1]
+# ¡Hola! Soy Leonardo Hasson 
 
-[cite_start]Estudiante de 3er año de **Ingeniería en Sistemas de Información** en la **UTN FRC** (Córdoba, Argentina). [cite_start]Apasionado por la ciberseguridad, el desarrollo seguro y la resolución de problemas complejos[cite: 8, 9, 10].
+Estudiante de 3er año de **Ingeniería en Sistemas de Información** en la **UTN FRC** (Córdoba, Argentina). Apasionado por la ciberseguridad, el desarrollo seguro y la resolución de problemas complejos.
 
 ---
 
 ### 🛡️ Ciberseguridad & Desarrollo
 Actualmente enfocado en el aprendizaje de **Seguridad Ofensiva** y **DevSecOps**. Me interesa la creación de herramientas que automaticen tareas de seguridad y el desarrollo de aplicaciones robustas con **Java**.
 
-- [cite_start]📍 Ubicado en Nueva Córdoba, Argentina [cite: 5]
-- [cite_start]🎓 Estudiante de 22 años en constante aprendizaje [cite: 1]
+- 📍 Ubicado en Nueva Córdoba, Argentina [cite: 5]
+- 🎓 Estudiante de 22 años en constante aprendizaje [cite: 1]
 - 🔭 Actualmente trabajando en laboratorios de **SQL Injection** y scripts de **Nmap**
 
 ---
@@ -26,8 +26,8 @@ Actualmente enfocado en el aprendizaje de **Seguridad Ofensiva** y **DevSecOps**
 
 ### 📜 Certificaciones
 
-- [cite_start]✅ **Google Cybersecurity Professional Certificate** [cite: 19]
-- [cite_start]⏳ **CompTIA Security+ (SY0-701)** - *En preparación* [cite: 18]
+- ✅ **Google Cybersecurity Professional Certificate** [cite: 19]
+- ⏳ **CompTIA Security+ (SY0-701)** - *En preparación* [cite: 18]
 - ⏳ **eJPT (eLearnSecurity Junior Penetration Tester)** - *En preparación*
 
 ---
@@ -38,5 +38,5 @@ Actualmente enfocado en el aprendizaje de **Seguridad Ofensiva** y **DevSecOps**
 ---
 
 ### 📫 Contacto
-[cite_start][![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/leonardo-hasson-789186306/) [cite: 7]
-[cite_start][![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hassonleonardo@gmail.com) [cite: 3]
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/leonardo-hasson-789186306/)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hassonleonardo@gmail.com)
