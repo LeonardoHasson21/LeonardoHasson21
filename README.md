@@ -26,8 +26,8 @@ Actualmente enfocado en el aprendizaje de **Seguridad Ofensiva** y **DevSecOps**
 
 ### 📜 Certificaciones
 
-- ✅ **Google Cybersecurity Professional Certificate** [cite: 19]
-- ⏳ **CompTIA Security+ (SY0-701)** - *En preparación* [cite: 18]
+- ✅ **Google Cybersecurity Professional Certificate**
+- ⏳ **CompTIA Security+ (SY0-701)** - *En preparación*
 - ⏳ **eJPT (eLearnSecurity Junior Penetration Tester)** - *En preparación*
 
 ---
