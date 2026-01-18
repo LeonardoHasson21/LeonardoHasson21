@@ -7,8 +7,8 @@ Estudiante de 3er año de **Ingeniería en Sistemas de Información** en la **UT
 ### 🛡️ Ciberseguridad & Desarrollo
 Actualmente enfocado en el aprendizaje de **Seguridad Ofensiva** y **DevSecOps**. Me interesa la creación de herramientas que automaticen tareas de seguridad y el desarrollo de aplicaciones robustas con **Java**.
 
-- 📍 Ubicado en Nueva Córdoba, Argentina [cite: 5]
-- 🎓 Estudiante de 22 años en constante aprendizaje [cite: 1]
+- 📍 Ubicado en Nueva Córdoba, Argentina
+- 🎓 Estudiante de 22 años en constante aprendizaje
 - 🔭 Actualmente trabajando en laboratorios de **SQL Injection** y scripts de **Nmap**
 
 ---
